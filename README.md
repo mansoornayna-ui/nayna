@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/mansoornayna-ui/nayna/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/mansoornayna-ui/nayna/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/mansoornayna-ui/nayna/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/mansoornayna-ui/nayna/tree/master/0045-jump-game-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/mansoornayna-ui/nayna/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/mansoornayna-ui/nayna/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/mansoornayna-ui/nayna/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/mansoornayna-ui/nayna/tree/master/0045-jump-game-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/mansoornayna-ui/nayna/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/mansoornayna-ui/nayna/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/mansoornayna-ui/nayna/tree/master/0045-jump-game-ii) |
 ## Sorting
 |  |
 | ------- |
